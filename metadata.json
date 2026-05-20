@@ -1,0 +1,6 @@
+{
+  "name": "Vibe Split",
+  "description": "A dynamic, itemized bill splitter with real-time tax, fee, and service charge adjustments for easy group sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
